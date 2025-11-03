@@ -42,7 +42,6 @@ class HeaderDict(dict):
         lowercased_ignore_list = [x.lower() for x in exclude]
 
         for header, value in iteritems(self):
-            if header.lower() not in lowercased_ignore_list:
-                filtered_headers[header] = value
+            pass
 
         return filtered_headers
